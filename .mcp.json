@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cellect-data": {
+      "type": "http",
+      "url": "https://www.cellect.ai/api/data/mcp"
+    }
+  }
+}

@@ -1,47 +1,44 @@
 # Cellect Agent Plugin
 
-Official agent plugin for **Cellect AI** — bringing free, read-only, zero-PII US real estate development public records (`Cellect Data`) to Claude, Claude Code, Gemini CLI, and MCP-compatible agents, with future expansion for interactive `Cellect Fi` developer workflows.
+Official Claude Code plugin and Gemini CLI extension for **Cellect** — starting with free, zero-PII US public real estate diligence and multifamily underwriting via the live [Cellect Data MCP server](https://www.cellect.ai/data) (`https://www.cellect.ai/api/data/mcp`).
+
+Live across **NJ, NY, PA, CT, TX, and FL** (7,138+ municipalities) and expanding state by state.
 
 ## What's included
 
-- **Remote MCP Server (`cellect-data`):** Streamable HTTP MCP at `https://www.cellect.ai/api/data/mcp` (no API key, no sign-in, strictly zero PII).
-  - `list_markets` — Live US state markets and dataset coverage (starting with all 564 New Jersey municipalities).
-  - `muni_benchmark` — 2020+ multifamily permits, permit-to-CO days, equalized effective tax rates, 2024 US Census ACS rent/income/vacancy benchmarks, rent control flags, and environmental notice counts.
-  - `zoning_envelopes` — Extracted municipal multifamily zoning bulk envelopes (by-right status, max height, stories, FAR, density, parking) across 15 covered NJ markets (235 districts).
-  - `env_site_screen` — Non-PII lot-level environmental deed notice screening by municipality, block, and lot.
-  - `mf_pipeline_compare` — Side-by-side comparison across 2–10 municipalities.
-  - `nj_round4_obligations` — NJ Round 4 (2025–2035) statutory affordable housing Present Need, Prospective Need, and delivery gaps.
-- **Agent Skills (`skills/`):**
-  - `nj-site-screen` — Structured New Jersey site and zoning feasibility screen.
-  - `nj-market-compare` — Side-by-side New Jersey multifamily market comparison and Round 4 gap ranking.
+### Skills & Slash Commands
+- **`diligence-site`** — Full municipal/parcel feasibility screen: property taxes, 2024 US Census rents & HUD FMR, 2020+ permits, zoning bulk envelopes, and environmental/deed-notice pre-screen.
+- **`diligence-market`** — Single-municipality snapshot or side-by-side 2–10 municipality comparison across tax load, rents/FMR, permit velocity, rent control, and supply gap.
+- **`diligence-zoning`** — Focused "what can I build here?" bulk check: by-right multifamily status, max height/stories, FAR, density (DU/acre), lot size, parking ratios, and primary ordinance links.
+- **`diligence-housing`** — Statutory affordable housing obligations and delivery gaps (NJ Round 4 today; extends as additional state mandates launch).
+- **`underwriting-pro-forma-mf`** — Preliminary ground-up multifamily development pro forma (development budget, stabilized NOI, property tax drag, yield-on-cost sensitivity, residual land value) seeded with live Cellect Data inputs.
+
+### Connected MCP Server (`cellect-data`)
+Streamable HTTP endpoint: `https://www.cellect.ai/api/data/mcp` (read-only, no API key required, zero PII, CC-BY-4.0).
+
+Canonical tools:
+- `markets_list`
+- `markets_benchmark_get`
+- `markets_compare`
+- `zoning_envelopes_get`
+- `environment_sites_screen`
+- `housing_obligations_list`
+
+Also exposes MCP Prompts (`diligence-*`, `underwriting-pro-forma-mf`) and MCP Resources (`cellect://markets/live`, `cellect://markets/{state}`).
 
 ## Install
 
-### Claude Code / Claude Plugins
-Install directly in Claude Code or via the Claude Plugin Directory:
-
-```text
-/plugin install cellect --marketplace cellect-ai/agent-plugin
+### Claude Code
+```bash
+claude plugin install https://github.com/cellect-ai/agent-plugin
 ```
 
-### Gemini CLI Extension
+### Gemini CLI
 ```bash
 gemini extensions install https://github.com/cellect-ai/agent-plugin
 ```
 
-### Direct Streamable HTTP MCP (Claude, ChatGPT, Grok, Cursor, VS Code)
-Connect directly to:
-
-```text
-https://www.cellect.ai/api/data/mcp
-```
-
-- **Auth:** None (public read-only)
-- **Official MCP Registry:** `ai.cellect/data`
-- **Public web reference tables & GET JSON:** `https://www.cellect.ai/data/nj`
-
-## Privacy & Data Scope
-
-- Strictly **zero PII**: contains no property owner names, mailing addresses, phone numbers, email addresses, or private tenant records.
-- Compiled from public municipal, state, and federal real estate records (CC-BY-4.0).
-- Support: [www.cellect.ai/contact](https://www.cellect.ai/contact) · Privacy: [www.cellect.ai/privacy](https://www.cellect.ai/privacy) · Terms: [www.cellect.ai/terms](https://www.cellect.ai/terms)
+## Privacy & License
+- **Zero PII:** Public municipal, state, US Census, and HUD records only — no owner names, emails, or personal contact data.
+- **Plugin license:** MIT (`LICENSE`). **Public data license:** CC-BY-4.0.
+- Privacy policy: https://www.cellect.ai/privacy

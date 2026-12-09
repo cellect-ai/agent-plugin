@@ -1,7 +1,7 @@
 {
   "name": "cellect",
-  "version": "1.0.0",
-  "description": "Real estate development public records and developer workflows via Cellect Data MCP (564 NJ municipalities: permits, equalized tax rates, 2024 US Census ACS rent/income, zoning bulk limits, environmental deed notices, and Round 4 housing obligations). Strictly zero PII.",
+  "version": "1.1.0",
+  "description": "Public US real estate diligence and multifamily underwriting via Cellect Data MCP (live across NJ, NY, PA, CT, TX & FL and expanding state by state: property taxes, 2024 US Census rents & HUD FMR, permits, zoning bulk envelopes, environmental screens, and pro forma workflows). Strictly zero PII.",
   "author": {
     "name": "Cellect AI",
     "email": "support@cellect.ai",
@@ -15,9 +15,10 @@
   "keywords": [
     "real-estate",
     "multifamily",
+    "underwriting",
     "zoning",
     "permits",
-    "new-jersey",
+    "property-tax",
     "mcp",
     "cellect"
   ]

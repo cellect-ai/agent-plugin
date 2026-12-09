@@ -1,7 +1,7 @@
 {
   "name": "cellect",
-  "version": "1.0.0",
-  "description": "Public US real estate development records via Cellect Data MCP (starting with all 564 New Jersey municipalities: permits, tax rates, 2024 Census rent/income, zoning bulk envelopes, environmental deed notices, and Round 4 housing obligations). Zero PII.",
+  "version": "1.1.0",
+  "description": "Public US real estate diligence and multifamily underwriting via Cellect Data MCP (live across NJ, NY, PA, CT, TX & FL and expanding state by state: property taxes, rents & HUD FMR, permits, zoning bulk envelopes, environmental screens, and pro forma workflows). Zero PII.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "cellect-data": {

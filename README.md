@@ -1,6 +1,6 @@
 # Cellect Agent Plugin
 
-Official Claude Code plugin and Gemini CLI extension for **Cellect**: free, zero-PII public US real estate diligence and multifamily underwriting through the live [Cellect Data MCP server](https://www.cellect.ai/data) (`https://www.cellect.ai/api/data/mcp`).
+Official Claude Code plugin for **Cellect**: free, zero-PII public US real estate diligence and multifamily underwriting through the live [Cellect Data MCP server](https://www.cellect.ai/data) (`https://www.cellect.ai/api/data/mcp`).
 
 Live in all 50 states and Washington, DC.
 
@@ -29,12 +29,15 @@ Read-only tools:
 - `federal_fha_search`: FHA-insured multifamily loans
 - `pro_forma_quick_screen`: quick multifamily development pro forma screen
 - `nj_approvals_path`: New Jersey multifamily approval steps and timeline
+- `us_approvals_path`: multifamily approval steps and statutory review clocks in 20 states
 
 One tool is not read-only: `send_feedback`. When the user asks for it or agrees, it sends a short report about wrong, outdated or missing data, or a tool problem, to the Cellect Data team. It cannot change, delete or publish any data.
 
 The server also offers MCP prompts (`diligence-*`, `underwriting-pro-forma-mf`) and MCP resources (`cellect://markets/live`, `cellect://markets/{state}`).
 
 Connection details for other MCP clients: https://www.cellect.ai/data/api
+
+A Gemini CLI version lives at https://github.com/cellect-ai/gemini-extension.
 
 ## Privacy & License
 - **Zero PII:** public municipal, state, US Census and HUD records only. No owner names, emails or personal contact data.

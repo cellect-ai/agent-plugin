@@ -1,7 +1,7 @@
 {
   "name": "cellect",
-  "version": "1.2.0",
-  "description": "Public US real estate diligence and multifamily underwriting via Cellect Data MCP, live in all 50 states and Washington, DC: property taxes, 2024 US Census rents and HUD FMR, permits, zoning bulk envelopes, environmental screens, LIHTC and FHA records, and pro forma workflows. Strictly zero PII.",
+  "version": "1.3.0",
+  "description": "Public US real estate diligence and multifamily underwriting via Cellect Data MCP, live in all 50 states and Washington, DC: property taxes, 2024 US Census rents and HUD FMR, permits, zoning bulk envelopes, environmental screens, LIHTC and FHA records, approvals paths and pro forma workflows. Strictly zero PII.",
   "author": {
     "name": "Cellect AI",
     "email": "support@cellect.ai",
